@@ -1,0 +1,11 @@
+### Coding Assignment: Multi-Agent System (Agentic Framework)
+
+### Project requirement ###
+
+Coding Assignment: Multi-Agent System (Agentic Framework)
+
+Build a small multi-agent system using any agentic framework (e.g. LangChain, AutoGen, CrewAI, Semantic Kernel, or a lightweight custom orchestration) that demonstrates agents collaborating to solve a real-world problem.
+
+Push the code to a public GitHub repository and share the link back with us so we can review it and schedule the technical interview.
+
+Note: This is not about size or UI polish. It’s about thinking, architecture, and agent interaction.
